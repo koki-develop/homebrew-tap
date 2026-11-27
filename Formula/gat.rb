@@ -5,12 +5,12 @@
 class Gat < Formula
   desc ""
   homepage ""
-  version "0.31.0"
+  version "0.31.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/koki-develop/gat/releases/download/v0.31.0/gat_Darwin_x86_64.tar.gz"
-      sha256 "4b11d6ad8b79d6791684321d023302a3f7fc5581a166bba8ee596f2538727c74"
+      url "https://github.com/koki-develop/gat/releases/download/v0.31.1/gat_Darwin_x86_64.tar.gz"
+      sha256 "8fb5f8f88483dbd3dd06239873fbc77a5c53013aa0efd180f750f5ba3e82455f"
 
       def install
         bin.install "gat"
@@ -20,8 +20,8 @@ class Gat < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/koki-develop/gat/releases/download/v0.31.0/gat_Darwin_arm64.tar.gz"
-      sha256 "486926edf54687499b35aefa0d60468f6b9b7ee0f5b1b8ee5039ade1d4f54937"
+      url "https://github.com/koki-develop/gat/releases/download/v0.31.1/gat_Darwin_arm64.tar.gz"
+      sha256 "e3e8c76c55001b37fd02d5e109b4ec75a2526b4363537eec190fd5ef087b7dde"
 
       def install
         bin.install "gat"
@@ -34,8 +34,8 @@ class Gat < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/koki-develop/gat/releases/download/v0.31.0/gat_Linux_x86_64.tar.gz"
-      sha256 "c1a1e1bd52eaabfb0c1d3117bc829386bb2d951874b650bb98f47f302a4ed79f"
+      url "https://github.com/koki-develop/gat/releases/download/v0.31.1/gat_Linux_x86_64.tar.gz"
+      sha256 "98deef977fa1ddd4f7bf94e5f2846dcc0993685ef85d7909017a769eceb66825"
       def install
         bin.install "gat"
         bash_completion.install "completions/gat.bash" => "gat"
@@ -44,8 +44,8 @@ class Gat < Formula
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/koki-develop/gat/releases/download/v0.31.0/gat_Linux_arm64.tar.gz"
-      sha256 "c0d24f529566814603bf7f44a54a70bef6bfae78af92ef43862fbd5c5b3ca3a4"
+      url "https://github.com/koki-develop/gat/releases/download/v0.31.1/gat_Linux_arm64.tar.gz"
+      sha256 "7d649e8ca0a15ab8f686b27ed29a5ac555a4d1520ad4b2f5381bbea073c6aefc"
       def install
         bin.install "gat"
         bash_completion.install "completions/gat.bash" => "gat"
