@@ -1,28 +1,28 @@
 class Ghasec < Formula
   desc ""
   homepage "https://github.com/koki-develop/ghasec"
-  version "0.18.0"
+  version "0.18.1"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/koki-develop/ghasec/releases/download/v#{version}/ghasec_Darwin_x86_64.tar.gz"
-      sha256 "a7fcc91fbae713f136fb22bcd51e9020051ebb955ce26f50e274bce451ca7cb9"
+      sha256 "6f960b3186394d462537611462a2ccb921082820089f37fef7c2564001d2026f"
     end
     on_arm do
       url "https://github.com/koki-develop/ghasec/releases/download/v#{version}/ghasec_Darwin_arm64.tar.gz"
-      sha256 "e4b95b10542a6ac4280d232c03729456ea4290bbc2d9202217df381653bf68ff"
+      sha256 "ed7066ae312238b1b76c4afb4d6c25c33b37af6791c0f2c329f9867b485f9d3d"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/koki-develop/ghasec/releases/download/v#{version}/ghasec_Linux_x86_64.tar.gz"
-      sha256 "0ff0d6aff97a931cf7dbb35209c550a46e5170b5a07e96b05446941bb06da70e"
+      sha256 "b78e1a044b3521005a3a39ff2520d60128e09aaf7f3e7818b6c389dfd14226ab"
     end
     on_arm do
       url "https://github.com/koki-develop/ghasec/releases/download/v#{version}/ghasec_Linux_arm64.tar.gz"
-      sha256 "4b642a07472ae3aa6cfdc31bc48c7ab441c90310e01e23277bb8615ac863f0ae"
+      sha256 "8788f7dc657fef4fe160a9537ce40979bd03df9abd719a984494af1316b4dba7"
     end
   end
 
