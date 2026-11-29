@@ -5,14 +5,14 @@
 class Clive < Formula
   desc "Automates terminal operations and lets you view them live via a browser"
   homepage "https://github.com/koki-develop/clive"
-  version "0.12.17"
+  version "0.12.18"
 
   depends_on "ttyd"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/koki-develop/clive/releases/download/v0.12.17/clive_Darwin_x86_64.tar.gz"
-      sha256 "eb5485603828810f9601ed384c4b5171a210a00063a936c28c3eebe7798596a2"
+      url "https://github.com/koki-develop/clive/releases/download/v0.12.18/clive_Darwin_x86_64.tar.gz"
+      sha256 "3a64fb28d8dfe23b8a92b785f255c7bd55d8f256055ad5b60fd716b87773052c"
 
       def install
         bin.install "clive"
@@ -22,8 +22,8 @@ class Clive < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/koki-develop/clive/releases/download/v0.12.17/clive_Darwin_arm64.tar.gz"
-      sha256 "e227c0f0a7bd572afe2e866d53d2085d82a6dc7b0c56f5e8975462234dcdb117"
+      url "https://github.com/koki-develop/clive/releases/download/v0.12.18/clive_Darwin_arm64.tar.gz"
+      sha256 "fb0a119f461bdb9598eea745e1e0304af5105a1a312d44541ce56db85b835ef0"
 
       def install
         bin.install "clive"
@@ -36,8 +36,8 @@ class Clive < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/koki-develop/clive/releases/download/v0.12.17/clive_Linux_x86_64.tar.gz"
-      sha256 "8aa75d745da3936a8fa416a48a7624a3f07c3b46d01598c5d5bc3fa9f0a39987"
+      url "https://github.com/koki-develop/clive/releases/download/v0.12.18/clive_Linux_x86_64.tar.gz"
+      sha256 "7ac82caa53166dedbcba367d2b442069921f835a3c05997aa49fac9931540904"
       def install
         bin.install "clive"
         bash_completion.install "completions/clive.bash" => "clive"
@@ -46,8 +46,8 @@ class Clive < Formula
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/koki-develop/clive/releases/download/v0.12.17/clive_Linux_arm64.tar.gz"
-      sha256 "195bcf947fe0d02201455321947ce4f5cbc9ecf6060c2f67f8048823125ed14d"
+      url "https://github.com/koki-develop/clive/releases/download/v0.12.18/clive_Linux_arm64.tar.gz"
+      sha256 "cfea08bffce0a5004823b92f2da474fc053885df13423323ca8365d9b011be6d"
       def install
         bin.install "clive"
         bash_completion.install "completions/clive.bash" => "clive"
