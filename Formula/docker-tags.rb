@@ -5,20 +5,20 @@
 class DockerTags < Formula
   desc ""
   homepage ""
-  version "0.11.0"
+  version "0.11.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/koki-develop/docker-tags/releases/download/v0.11.0/docker-tags_Darwin_x86_64.tar.gz"
-      sha256 "b1863a65af51314f08e69572ee99b0b9356eae35716b4029c799202b05833429"
+      url "https://github.com/koki-develop/docker-tags/releases/download/v0.11.2/docker-tags_Darwin_x86_64.tar.gz"
+      sha256 "f251143e051041653fe1687be323cd8938c1f28fe3c8ce56f7a8064fc2349006"
 
       def install
         bin.install "docker-tags"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/koki-develop/docker-tags/releases/download/v0.11.0/docker-tags_Darwin_arm64.tar.gz"
-      sha256 "d5e529a7c3b5271758048d5f59c18a61ef92122917d06b4aba45d5c930333a59"
+      url "https://github.com/koki-develop/docker-tags/releases/download/v0.11.2/docker-tags_Darwin_arm64.tar.gz"
+      sha256 "ef709af84d29523850fc328caf6c962912d8c8cd8cb143ade152522552c4717a"
 
       def install
         bin.install "docker-tags"
@@ -28,15 +28,15 @@ class DockerTags < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/koki-develop/docker-tags/releases/download/v0.11.0/docker-tags_Linux_x86_64.tar.gz"
-      sha256 "816d1a553d7fa6dca34aa2e014dedb19bff56105766e89f84463a2673be0ddc6"
+      url "https://github.com/koki-develop/docker-tags/releases/download/v0.11.2/docker-tags_Linux_x86_64.tar.gz"
+      sha256 "9a0d807b11611f0fadda0c2fcd2d71bfa948d9a05650d57a7b7e5cfcdf40d781"
       def install
         bin.install "docker-tags"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/koki-develop/docker-tags/releases/download/v0.11.0/docker-tags_Linux_arm64.tar.gz"
-      sha256 "2bf472fb7563d7de7fb6c4c7e645e6fa65e800cbdc50b26d5af94dda92ba1b1e"
+      url "https://github.com/koki-develop/docker-tags/releases/download/v0.11.2/docker-tags_Linux_arm64.tar.gz"
+      sha256 "95410214d30d01f20d1b188d9b5f4c941ab048be9425ff0793b7a383bc8d23cb"
       def install
         bin.install "docker-tags"
       end
