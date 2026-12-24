@@ -2,10 +2,10 @@
 # frozen_string_literal: true
 
 cask "hako" do
-  version "0.8.0"
-  sha256 "812036649c2e7e9bfb226ad4400c085eb7e741b16f8cede242574e50bf7d406c"
+  version "0.9.0"
+  sha256 "6db23cd478631febd6e62cdb971ab8540e1802345909319c84c418d2cc81d59f"
 
-  url "https://github.com/koki-develop/hako/releases/download/v0.8.0/Hako_0.8.0_aarch64.dmg"
+  url "https://github.com/koki-develop/hako/releases/download/v0.9.0/Hako_0.9.0_aarch64.dmg"
   name "Hako"
   desc "Everyday tools in one box"
   homepage "https://github.com/koki-develop/hako"
@@ -16,9 +16,16 @@ cask "hako" do
 
   app "Hako.app"
 
-  uninstall quit: "me.koki.hako"
+  uninstall quit:   "me.koki.hako",
+            signal: [["TERM", "me.koki.hako"]]
 
   zap login_item: "Hako",
+      script:     {
+        executable:   "/usr/bin/defaults",
+        args:         ["delete", "me.koki.hako"],
+        must_succeed: false,
+        print_stderr: false,
+      },
       trash:      [
         "~/Library/Application Support/me.koki.hako",
         "~/Library/Caches/me.koki.hako",
