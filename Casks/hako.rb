@@ -2,10 +2,10 @@
 # frozen_string_literal: true
 
 cask "hako" do
-  version "0.14.0"
-  sha256 "9668a115cbee094df3ac9a57eedcf05461dadea2b35ccab0c7d49a78752d77b9"
+  version "0.14.1"
+  sha256 "9d031c4b876f59361b04779b966d50b788958c5b0f59a7aa9619a3638a6ec116"
 
-  url "https://github.com/koki-develop/hako/releases/download/v0.14.0/Hako_0.14.0_aarch64.dmg"
+  url "https://github.com/koki-develop/hako/releases/download/v0.14.1/Hako_0.14.1_aarch64.dmg"
   name "Hako"
   desc "Everyday tools in one box"
   homepage "https://github.com/koki-develop/hako"
